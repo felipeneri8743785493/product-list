@@ -6,7 +6,7 @@ To run this project locally, follow these steps:
    ```  
 2. Navigate to the project directory:
    ```bash
-   cd product-list-with-cart
+   cd 
    ```
 3. Install the dependencies:
    ```bash
@@ -20,3 +20,4 @@ To run this project locally, follow these steps:
 ## Author
 
 Felipe Neri - Desarrollador Web
+
